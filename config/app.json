@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "AM PREM",
+  "packageName": "com.web2apk.ampremwlzw",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "audio",
+    "file_manager"
+  ]
 }
